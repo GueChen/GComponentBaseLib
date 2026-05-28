@@ -9,7 +9,7 @@
 #include <Eigen/Core>
 #include <Eigen/LU>
 
-#include <magic_enum.hpp>
+#include <magic_enum/magic_enum.hpp>
 
 #include <functional>
 #include <algorithm>
@@ -35,7 +35,7 @@ using Eigen::Matrix4d;
 
 
 /// <summary>
-/// ²åÖµº¯Êý£¬Ä¿Ç°½öÖ§³ÖÁÐÏòÁ¿²åÖµ£¬´ýÍêÉÆÎªÐÐÁÐ¾ùÖ§³Ö
+/// ï¿½ï¿½Öµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä¿Ç°ï¿½ï¿½Ö§ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Öµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Îªï¿½ï¿½ï¿½Ð¾ï¿½Ö§ï¿½ï¿½
 /// </summary>
 /// <typeparam name="_AnyVec"></typeparam>
 /// <param name="v1"></param>
@@ -64,7 +64,7 @@ inline double Lerp(double d1, double d2, double t)
 /// <summary>
 /// (1 - t) * a + t * b
 /// <para>
-/// ÏßÐÔ²åÖµ
+/// ï¿½ï¿½ï¿½Ô²ï¿½Öµ
 /// </para>
 /// </summary>
 /// <param name="a"></param>
@@ -76,7 +76,7 @@ inline float Lerp(float a, float b, float t) {
 }
 
 /// <summary>
-/// ½«Ïß¶Î¿Õ¼ä½øÐÐ n µÈ·Öº¯Êý
+/// ï¿½ï¿½ï¿½ß¶Î¿Õ¼ï¿½ï¿½ï¿½ï¿½ n ï¿½È·Öºï¿½ï¿½ï¿½
 /// </summary>
 /// <param name="lowerBound"></param>
 /// <param name="upperBound"></param>
@@ -124,7 +124,7 @@ GetCenterOfCircle(const Eigen::MatrixBase<Derived>& p1,
 }
 
 /// <summary>
-/// »ñÈ¡´Ó v1 µ½ v2 µÄÐý×ªÏòÁ¿Öá½Ç±íÊ¾
+/// ï¿½ï¿½È¡ï¿½ï¿½ v1 ï¿½ï¿½ v2 ï¿½ï¿½ï¿½ï¿½×ªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ç±ï¿½Ê¾
 /// v1 -> v2
 /// v2 = [rot]^ * v1
 /// </summary>

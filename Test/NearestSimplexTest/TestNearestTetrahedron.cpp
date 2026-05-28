@@ -3,6 +3,7 @@
 
 #include <iostream>
 #include <format>
+#include <iomanip>
 #include <random>
 
 #include <gtest/gtest.h>

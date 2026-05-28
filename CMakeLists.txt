@@ -17,6 +17,7 @@ add_library(${TARGET_NAME} ${SOURCE_FILES} ${HEADER_FILES})
 
 set_property(TARGET ${TARGET_NAME} PROPERTY CXX_STANDARD 20)
 set_property(TARGET ${TARGET_NAME} PROPERTY LINKER_LANGUAGE CXX)
+target_compile_definitions(${TARGET_NAME} PUBLIC GLM_ENABLE_EXPERIMENTAL)
 
 target_include_directories(${TARGET_NAME} PUBLIC
 	source
